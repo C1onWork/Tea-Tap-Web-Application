@@ -1,6 +1,6 @@
-# TeaTAP - Premium Tea Shop Web Application
+# TeaTAP - Coffee Milk Tea Shop Web Application
 
-A modern, full-stack web application for managing a premium tea shop with POS, inventory, analytics, and loyalty program features.
+A modern, full-stack web application for managing a Coffee and Milk tea shop with POS, inventory, analytics, and loyalty program features.
 
 ## Features
 
